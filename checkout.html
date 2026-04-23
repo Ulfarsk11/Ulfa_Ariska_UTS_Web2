@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow p-4 flex justify-between items-center sticky top-0">
+    <h1 class="text-xl font-bold text-pink-500">Syahla Bag Store</h1>
+
+    <div class="space-x-4">
+      <a href="index.html" class="hover:text-pink-500">Home</a>
+      <a href="cart.html" class="hover:text-pink-500">Cart</a>
+      <a href="orders.html" class="hover:text-pink-500">Orders</a>
+    </div>
+  </nav>
+
+  <!-- Container -->
+  <div class="max-w-md mx-auto bg-white p-6 rounded-xl shadow mt-10">
+
+    <h1 class="text-2xl font-bold mb-4 text-center text-pink-500">
+      Checkout
+    </h1>
+
+    <!-- Form -->
+    <input id="name" placeholder="Nama"
+      class="border p-2 w-full mb-3 rounded-lg">
+
+    <input id="address" placeholder="Alamat"
+      class="border p-2 w-full mb-3 rounded-lg">
+
+    <input id="phone" placeholder="No HP"
+      class="border p-2 w-full mb-4 rounded-lg">
+
+    <!-- Button -->
+    <button onclick="processCheckout()" 
+      class="bg-green-500 text-white w-full py-2 rounded-lg hover:bg-green-600 transition">
+      Bayar Sekarang
+    </button>
+
+  </div>
+
+  <script src="js/order.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login - Syahla Bag Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    // kalau sudah login, langsung ke index
+    const user = localStorage.getItem("currentUser");
+    if (user) {
+      window.location.href = "index.html";
+    }
+  </script>
+</head>
+
+<body class="bg-gradient-to-br from-pink-100 to-white flex justify-center items-center h-screen">
+
+  <div class="bg-white p-6 rounded shadow w-80">
+    <h2 class="text-xl font-bold mb-4 text-center text-pink-500">Login</h2>
+
+    <input id="email" type="email" placeholder="Email"
+      class="border p-2 w-full mb-2 rounded">
+
+    <input id="password" type="password" placeholder="Password"
+      class="border p-2 w-full mb-3 rounded">
+
+    <button onclick="login()"
+      class="bg-pink-500 text-white w-full py-2 rounded hover:bg-pink-600">
+      Login
+    </button>
+
+    <p class="text-sm mt-3 text-center">
+      Belum punya akun? 
+      <a href="register.html" class="text-pink-500">Daftar</a>
+    </p>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

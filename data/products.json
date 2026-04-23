@@ -1,0 +1,99 @@
+
+[
+  {
+    "id": 1,
+    "name": "Tas Selempang Wanita",
+    "price": 35000,
+    "category": "Selempang",
+    "image": "assets/tas1.jpg",
+    "description": "Tas elegan untuk hangout"
+  },
+  {
+    "id": 2,
+    "name": "Tas Tote Bag Korea",
+    "price": 25000,
+    "category": "Tote Bag",
+    "image": "assets/tas2.jpg",
+    "description": "Tote bag simple dan stylish"
+  },
+  {
+    "id": 3,
+    "name": "Tas Ransel Wanita",
+    "price": 32000,
+    "category": "Ransel",
+    "image": "assets/tas3.jpg",
+    "description": "Tas nyaman untuk sehari-hari"
+  },
+  {
+    "id": 4,
+    "name": "Tas Pesta Elegan",
+    "price": 24000,
+    "category": "Pesta",
+    "image": "assets/tas4.jpg",
+    "description": "Tas mewah untuk acara formal"
+  },
+  {
+    "id": 5,
+    "name": "Tas Mini Sling Bag",
+    "price": 32000,
+    "category": "Selempang",
+    "image": "assets/tas5.jpg",
+    "description": "Tas kecil lucu kekinian"
+  },
+  {
+    "id": 6,
+    "name": "Tas Shoulder Bag Wanita",
+    "price": 40000,
+    "category": "Shoulder Bag",
+    "image": "assets/tas6.jpg",
+    "description": "Tas stylish untuk kerja"
+  },
+{
+  "id": 7,
+  "name": "Tas Bucket Wanita",
+  "price": 33000,
+  "category": "Bucket",
+  "image": "assets/tas7.jpg",
+  "description": "Tas bucket trendy dengan desain modern"
+},
+{
+  "id": 8,
+  "name": "Tas Clutch Wanita",
+  "price": 28000,
+  "category": "Clutch",
+  "image": "assets/tas8.jpg",
+  "description": "Tas kecil elegan untuk acara formal"
+},
+{
+  "id": 9,
+  "name": "Tas Handbag Elegan",
+  "price": 75000,
+  "category": "Handbag",
+  "image": "assets/tas9.jpg",
+  "description": "Handbag premium untuk tampilan stylish"
+},
+{
+  "id": 10,
+  "name": "Tas Kanvas Casual",
+  "price": 450000,
+  "category": "Kanvas",
+  "image": "assets/tas10.jpg",
+  "description": "Tas santai cocok untuk aktivitas harian"
+},
+{
+  "id": 11,
+  "name": "Tas Mini Backpack",
+  "price": 35000,
+  "category": "Ransel",
+  "image": "assets/tas11.jpg",
+  "description": "Ransel kecil lucu dan praktis"
+},
+{
+  "id": 12,
+  "name": "Tas Fashion Korea Style",
+  "price": 37000,
+  "category": "Fashion",
+  "image": "assets/tas12.jpg",
+  "description": "Tas kekinian ala Korea, cocok untuk remaja"
+}
+]
